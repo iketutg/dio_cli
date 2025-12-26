@@ -113,6 +113,24 @@ Jika sukses, aplikasi menampilkan:
 Komponen UI: lihat [predection_form_page.dart](file:///Users/iketutgunawan/Learning/Kampus/temp/dio_cli/lib/presentation/pages/predection_form_page.dart).  
 Alur data: ViewModel → Usecase → ApiService → Model → UI.
 
+## Screenshot Aplikasi
+Berikut tampilan hasil dari menjalankan aplikasi (diambil dari folder `output`):
+
+**Page-01 — form input**  
+![Page 01 — form input](output/page-01.png)
+
+**Page-02 — memilih tanggal lahir**  
+![Page 02 — memilih tanggal lahir](output/page-02.png)
+
+**Page-03 — memilih focus**  
+![Page 03 — memilih focus](output/page-03.png)
+
+**Page-04 — process loading setelah di tekan submit**  
+![Page 04 — process loading setelah di tekan submit](output/page-04.png)
+
+**Page-05 — hasil dari zodiact prediction**  
+![Page 05 — hasil dari zodiact prediction](output/page-05.png)
+
 ## Profil
 Silakan lengkapi data berikut sesuai identitas Anda:
 - NIM: [isi di sini]
